@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Wine Whisper Theme",
+  "version": "1.0.0",
+  "description": "A quiet solid-color theme pairing deep wine red, dusty rose and soft blush white.",
+  "icons": {"128": "logo/logo128.png"},
+  "theme": {
+    "colors": {
+      "frame": [64,22,32],
+      "frame_inactive": [100,54,64],
+      "toolbar": [184,137,131],
+      "tab_text": [64,22,32],
+      "tab_background_text": [245,235,232],
+      "tab_background_text_inactive": [245,235,232],
+      "bookmark_text": [64,22,32],
+      "toolbar_text": [64,22,32],
+      "toolbar_button_icon": [64,22,32],
+      "omnibox_background": [245,235,232],
+      "omnibox_text": [64,22,32],
+      "ntp_background": [245,235,232],
+      "ntp_text": [64,22,32],
+      "ntp_link": [141,48,67],
+      "ntp_header": [64,22,32],
+      "button_background": [141,48,67]
+    }
+  }
+}
